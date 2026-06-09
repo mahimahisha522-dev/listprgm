@@ -11,3 +11,4 @@ a=[1,2,3]
 b=[4,5]
 total=a+b
 print("total=",total)
+print("nums=",nums)
