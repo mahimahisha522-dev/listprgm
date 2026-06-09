@@ -1,0 +1,13 @@
+fruits=["apple","banana"]
+fruits.append("orange")
+print("fruits=",fruits)
+fruits=["apple","banana","grape"]
+fruits.pop(1)
+print("fruits=",fruits)
+nums=[1,2,3,41]
+nums.reverse()
+print("nums=",nums)
+a=[1,2,3]
+b=[4,5]
+total=a+b
+print("total=",total)
